@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160d20" />
+  <title>For My Sister ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <audio id="birthdayMusic" loop>
+    <source src="music/birthday.webm" type="audio/webm">
+  </audio>
+  <div id="loader" class="loader">
+    <div class="loader-heart">♥</div>
+    <p>Preparing a little surprise...</p>
+  </div>
+
+  <div id="intro" class="intro">
+    <div class="stars"></div>
+    <div class="intro-content">
+      <div class="tiny-line">A little something made with love</div>
+      <div class="gift-wrap" aria-hidden="true">
+        <div class="gift-lid"></div>
+        <div class="gift-box"></div>
+        <div class="gift-ribbon"></div>
+        <div class="gift-bow bow-left"></div>
+        <div class="gift-bow bow-right"></div>
+      </div>
+      <p class="intro-small">For the most special sister</p>
+      <h1>There's a surprise<br><span>waiting for you.</span></h1>
+      <button id="openBtn" class="primary-btn">
+        <span>Open Your Surprise</span><b>♡</b>
+      </button>
+      <p class="tap-note">Click once. Then let the memories begin.</p>
+    </div>
+  </div>
+
+  <main id="main" class="site" aria-hidden="true">
+    <div class="cursor-glow"></div>
+
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="floating-heart h1">♥</div>
+      <div class="floating-heart h2">♡</div>
+      <div class="floating-heart h3">♥</div>
+      <div class="hero-copy">
+        <p class="eyebrow">TODAY IS YOUR DAY</p>
+        <h2>Happy<br><em>Birthday</em></h2>
+        <p class="hero-name">My dear sister <span>❤️</span></p>
+        <p class="hero-sub">Some people make life brighter simply by being in it.<br>You're one of those people.</p>
+        <a class="scroll-cue" href="#memories">Scroll to begin <span>↓</span></a>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="images/birthday-dress.png" alt="Birthday celebration portrait" />
+          <div class="photo-shine"></div>
+        </div>
+        <div class="photo-tag">the birthday girl ✨</div>
+      </div>
+      <div class="hero-bottom">30 • 08 • A DAY WORTH CELEBRATING</div>
+    </section>
+
+    <section class="wish-section" id="wish">
+      <div class="section-kicker">01 / THE WISH</div>
+      <div class="wish-card">
+        <div class="wish-sparkles">✦　✧　✦</div>
+        <p class="script">For you...</p>
+        <h3>May your smile<br>always find its way back.</h3>
+        <p>
+          May this new year of your life bring you beautiful surprises,
+          peaceful days, people who truly value you, and countless reasons
+          to be proud of the person you're becoming.
+        </p>
+        <div class="wish-divider">♥</div>
+        <p class="small-wish">And whenever life gets a little difficult,<br>remember that you will never have to face it
+          alone.</p>
+      </div>
+    </section>
+
+    <section class="memories" id="memories">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-kicker">02 / LITTLE MOMENTS</span>
+          <h3>A few moments<br><em>worth keeping.</em></h3>
+        </div>
+        <p>Three photographs. A thousand memories.<br>And many more still waiting to happen.</p>
+      </div>
+
+      <div class="gallery">
+        <article class="memory-card card-one reveal">
+          <div class="image-wrap">
+            <img src="images/red-dress.png" alt="Portrait in red and orange traditional dress" />
+          </div>
+          <div class="card-caption">
+            <span>01</span>
+            <h4>Just you, being you.</h4>
+            <p>Simple moments have a way of becoming our favourite memories.</p>
+          </div>
+        </article>
+
+        <article class="memory-card card-two reveal">
+          <div class="image-wrap">
+            <img src="images/birthday-dress.png" alt="Birthday celebration portrait surrounded by flowers" />
+          </div>
+          <div class="card-caption">
+            <span>02</span>
+            <h4>Today looks good on you.</h4>
+            <p>A day made for celebrating the person you are.</p>
+          </div>
+        </article>
+
+        <article class="memory-card card-three reveal">
+          <div class="image-wrap">
+            <img src="images/us-together.png" alt="Brother and sister together" />
+          </div>
+          <div class="card-caption">
+            <span>03</span>
+            <h4>Us. Always.</h4>
+            <p>No matter how much life changes, some bonds only grow stronger.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <p class="big-quote reveal">Home isn't always a place.<br><em>Sometimes, it's a person.</em></p>
+      <p class="quote-note reveal">— and I'm lucky enough to call you my sister.</p>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="section-kicker">03 / A LETTER FOR YOU</div>
+      <div class="letter-intro reveal">
+        <p class="script">There are some things...</p>
+        <h3>that are easier<br>to write than to say.</h3>
+        <p>So I wrote them down for you.</p>
+      </div>
+
+      <button id="letterBtn" class="envelope" aria-label="Open the letter">
+        <div class="envelope-back"></div>
+        <div class="letter-paper">
+          <div class="letter-lines">
+            <span>To my favourite sister,</span>
+            <span>with all my love...</span>
+          </div>
+        </div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <div class="seal">♥</div>
+      </button>
+      <p class="envelope-hint">Tap the envelope to read the letter</p>
+    </section>
+
+    <div id="letterModal" class="letter-modal" aria-hidden="true">
+      <div class="modal-backdrop"></div>
+      <div class="letter-sheet">
+        <button id="closeLetter" class="close-letter" aria-label="Close letter">×</button>
+        <div class="paper-decoration">✦</div>
+        <p class="letter-date">ON YOUR SPECIAL DAY</p>
+        <h3>Dear Sister,</h3>
+        <div class="letter-body">
+          <p>
+            I don't always say it, but having you as my sister is one of those
+            things in life that I will always be grateful for.
+          </p>
+          <p>
+            We've shared ordinary days, silly moments, little arguments,
+            laughter, and memories that probably meant nothing to anyone else
+            but somehow mean everything to us. Looking back, those small
+            moments are the ones I treasure the most.
+          </p>
+          <p>
+            I hope you know how special you are—not because today is your
+            birthday, but because of the person you are every single day.
+            I hope you keep smiling the way you do, keep chasing the things
+            that make you happy, and never forget how much you are loved.
+          </p>
+          <p>
+            Life will change. We will grow, get busy, have our own paths and
+            our own dreams. But one thing I hope never changes is this:
+            <strong>I'll always be your brother, and you'll always have me.</strong>
+          </p>
+          <p>
+            Happy birthday. May this year be kinder, brighter and more
+            beautiful than you imagined. And may there be many, many more
+            birthdays where we get to stand beside each other and laugh about
+            how quickly time passed.
+          </p>
+        </div>
+        <div class="signature">
+          <span>With all my love,</span>
+          <strong>Your Brother ❤️</strong>
+        </div>
+      </div>
+    </div>
+
+    <section class="final-section" id="final">
+      <div class="final-particles"></div>
+      <p class="section-kicker">04 / ONE LAST THING</p>
+      <div class="final-content reveal">
+        <p class="script">No matter where life takes us...</p>
+        <h3>You'll always<br>be my <em>sister.</em></h3>
+        <div class="final-heart">♥</div>
+        <p class="final-wish">Happy Birthday. Here's to you, to us,<br>and to all the memories still waiting for us.</p>
+        <button id="fireworkBtn" class="primary-btn outline">Make a wish ✨</button>
+      </div>
+      <footer>MADE WITH LOVE • JUST FOR YOU</footer>
+    </section>
+  </main>
+
+  <button id="musicBtn" class="music-btn" title="Music is optional">
+    <span class="music-icon">♫</span><span>Music</span>
+  </button>
+
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+
+</html>
